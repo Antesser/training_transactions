@@ -1,0 +1,52 @@
+[
+  {
+    "id": "USR-2001",
+    "email": "ivan.petrov@example.com",
+    "full_name": "Иван Петров"
+  },
+  {
+    "id": "USR-2002",
+    "email": "maria.sidorova@example.com",
+    "full_name": "Мария Сидорова"
+  },
+  {
+    "id": "USR-2003",
+    "email": "alexey.kuznetsov@example.com",
+    "full_name": "Алексей Кузнецов"
+  },
+  {
+    "id": "USR-2004",
+    "email": "ekaterina.frolova@example.com",
+    "full_name": "Екатерина Фролова"
+  },
+  {
+    "id": "USR-2005",
+    "email": "dmitry.morozov@example.com",
+    "full_name": "Дмитрий Морозов"
+  },
+  {
+    "id": "USR-2006",
+    "email": "olga.belova@example.com",
+    "full_name": "Ольга Белова"
+  },
+  {
+    "id": "USR-2007",
+    "email": "sergey.romanov@example.com",
+    "full_name": "Сергей Романов"
+  },
+  {
+    "id": "USR-2008",
+    "email": "anna.volkova@example.com",
+    "full_name": "Анна Волкова"
+  },
+  {
+    "id": "USR-2009",
+    "email": "pavel.ivanov@example.com",
+    "full_name": "Павел Иванов"
+  },
+  {
+    "id": "USR-2010",
+    "email": "elena.smirnova@example.com",
+    "full_name": "Елена Смирнова"
+  }
+]
